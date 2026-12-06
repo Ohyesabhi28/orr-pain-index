@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-05T22:46:57Z",
+  "generated_at_utc": "2026-12-06T07:12:52Z",
   "weeks": [
     {
       "week_start": "2026-11-16",
@@ -58,25 +58,25 @@
       "partial": true,
       "routes": {
         "airport-hebbal": 3.3,
-        "bellandur-sarjapurroad": 5.7,
+        "bellandur-sarjapurroad": 5.3,
         "bellandur-silkboard": 4.6,
-        "electroniccity-silkboard": 5.4,
-        "hebbal-airport": 4.2,
-        "hebbal-krpuram": 4.3,
-        "hebbal-manyata": 15.1,
-        "krpuram-hebbal": 4.2,
-        "krpuram-marathahalli": 4.3,
-        "krpuram-whitefield": 6.3,
-        "manyata-hebbal": 13.7,
-        "marathahalli-krpuram": 5.4,
-        "marathahalli-silkboard": 6.8,
-        "marathahalli-whitefield": 11.2,
-        "sarjapurroad-bellandur": 5.1,
-        "silkboard-bellandur": 6.0,
-        "silkboard-electroniccity": 5.4,
-        "silkboard-marathahalli": 6.5,
-        "whitefield-krpuram": 5.6,
-        "whitefield-marathahalli": 11.0
+        "electroniccity-silkboard": 5.6,
+        "hebbal-airport": 4.3,
+        "hebbal-krpuram": 4.4,
+        "hebbal-manyata": 15.8,
+        "krpuram-hebbal": 4.5,
+        "krpuram-marathahalli": 4.5,
+        "krpuram-whitefield": 6.6,
+        "manyata-hebbal": 15.2,
+        "marathahalli-krpuram": 5.6,
+        "marathahalli-silkboard": 6.7,
+        "marathahalli-whitefield": 10.8,
+        "sarjapurroad-bellandur": 4.8,
+        "silkboard-bellandur": 5.8,
+        "silkboard-electroniccity": 5.5,
+        "silkboard-marathahalli": 6.2,
+        "whitefield-krpuram": 5.8,
+        "whitefield-marathahalli": 10.8
       }
     }
   ],
