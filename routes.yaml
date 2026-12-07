@@ -34,7 +34,7 @@ routes:
     name: Hebbal to KR Puram
     corridor: KR Puram – Hebbal
     direction: eastbound
-    points: [[13.04374, 77.60106], [13.03822, 77.62586], [13.02158, 77.64981], [13.00041, 77.67698]]
+    points: [[13.04374, 77.60106], [13.02158, 77.64981], [13.00041, 77.67698]]
   # Path checked on OpenStreetMap routing, not yet against TomTom
   - id: silkboard-electroniccity
     name: Silk Board to Electronic City

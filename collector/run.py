@@ -3,6 +3,7 @@ import csv
 import logging
 import os
 import sys
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Callable
@@ -14,11 +15,20 @@ from collector.tomtom import Observation, fetch_route
 
 log = logging.getLogger(__name__)
 
+# TomTom limits requests per second, so leave a gap between routes.
+REQUEST_GAP_S = 0.25
+
 HEADER = ["observed_at_utc", "route_id", "live_s", "free_flow_s", "distance_m", "status"]
 
 
-def collect(routes: list[Route], fetch: Callable[[Route], Observation]) -> list[Observation]:
-    return [fetch(route) for route in routes]
+def collect(routes: list[Route], fetch: Callable[[Route], Observation],
+            sleep: Callable[[float], None] = time.sleep) -> list[Observation]:
+    observations = []
+    for route in routes:
+        if observations:
+            sleep(REQUEST_GAP_S)
+        observations.append(fetch(route))
+    return observations
 
 
 def _cell(value) -> str:

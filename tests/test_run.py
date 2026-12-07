@@ -95,6 +95,13 @@ def test_timestamp_truncated_to_seconds(tmp_path):
     assert lines(path)[1].startswith("2026-11-14T03:07:00Z,")
 
 
+def test_collect_pauses_between_requests_only():
+    events = []
+    run.collect(make_routes(3), lambda r: events.append(r.id) or ok(r.id),
+                sleep=lambda s: events.append(s))
+    assert events == ["r1", run.REQUEST_GAP_S, "r2", run.REQUEST_GAP_S, "r3"]
+
+
 def test_collect_calls_fetch_per_route():
     obs = run.collect(make_routes(3), lambda r: ok(r.id))
     assert [o.route_id for o in obs] == ["r1", "r2", "r3"]
