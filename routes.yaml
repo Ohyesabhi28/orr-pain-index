@@ -1,121 +1,121 @@
 routes:
-  # UNVERIFIED: check path on a map before collection starts
+  # Path checked on OpenStreetMap routing, not yet against TomTom
   - id: silkboard-marathahalli
     name: Silk Board to Marathahalli
     corridor: Silk Board – Marathahalli
     direction: eastbound
-    points: [[12.9177, 77.6238], [12.9255, 77.6760], [12.9569, 77.7011]]
-  # UNVERIFIED: check path on a map before collection starts
+    points: [[12.91721, 77.62744], [12.9241, 77.67243], [12.95319, 77.70009]]
+  # Path checked on OpenStreetMap routing, not yet against TomTom
   - id: marathahalli-silkboard
     name: Marathahalli to Silk Board
     corridor: Silk Board – Marathahalli
     direction: westbound
-    points: [[12.9569, 77.7011], [12.9251, 77.6760], [12.9177, 77.6238]]
-  # UNVERIFIED: check path on a map before collection starts
+    points: [[12.95318, 77.70024], [12.92397, 77.67248], [12.9171, 77.6274]]
+  # Path checked on OpenStreetMap routing, not yet against TomTom
   - id: marathahalli-krpuram
     name: Marathahalli to KR Puram
     corridor: Marathahalli – KR Puram
     direction: northbound
-    points: [[12.9569, 77.7011], [12.9910, 77.6930], [13.0008, 77.6960]]
-  # UNVERIFIED: check path on a map before collection starts
+    points: [[12.96094, 77.70142], [12.9793, 77.69479], [12.99524, 77.68442]]
+  # Path checked on OpenStreetMap routing, not yet against TomTom
   - id: krpuram-marathahalli
     name: KR Puram to Marathahalli
     corridor: Marathahalli – KR Puram
     direction: southbound
-    points: [[13.0008, 77.6960], [12.9910, 77.6934], [12.9569, 77.7011]]
-  # UNVERIFIED: check path on a map before collection starts
+    points: [[12.99529, 77.68452], [12.9794, 77.69495], [12.96093, 77.70155]]
+  # Path checked on OpenStreetMap routing, not yet against TomTom
   - id: krpuram-hebbal
     name: KR Puram to Hebbal
     corridor: KR Puram – Hebbal
     direction: westbound
-    points: [[13.0008, 77.6960], [13.0170, 77.6640], [13.0400, 77.6400], [13.0450, 77.6180], [13.0358, 77.5970]]
-  # UNVERIFIED: check path on a map before collection starts
+    points: [[13.00026, 77.67709], [13.02142, 77.64974], [13.03817, 77.62573], [13.04364, 77.60107]]
+  # Path checked on OpenStreetMap routing, not yet against TomTom
   - id: hebbal-krpuram
     name: Hebbal to KR Puram
     corridor: KR Puram – Hebbal
     direction: eastbound
-    points: [[13.0358, 77.5970], [13.0446, 77.6180], [13.0396, 77.6400], [13.0166, 77.6640], [13.0008, 77.6960]]
-  # UNVERIFIED: check path on a map before collection starts
+    points: [[13.04374, 77.60106], [13.03822, 77.62586], [13.02158, 77.64981], [13.00041, 77.67698]]
+  # Path checked on OpenStreetMap routing, not yet against TomTom
   - id: silkboard-electroniccity
     name: Silk Board to Electronic City
     corridor: Silk Board – Electronic City
     direction: southbound
-    points: [[12.9177, 77.6238], [12.9086, 77.6240], [12.8680, 77.6610], [12.8452, 77.6602]]
-  # UNVERIFIED: check path on a map before collection starts
+    points: [[12.91111, 77.62648], [12.87984, 77.64573], [12.84948, 77.66967]]
+  # Path checked on OpenStreetMap routing, not yet against TomTom
   - id: electroniccity-silkboard
     name: Electronic City to Silk Board
     corridor: Silk Board – Electronic City
     direction: northbound
-    points: [[12.8452, 77.6602], [12.8680, 77.6606], [12.9086, 77.6236], [12.9177, 77.6238]]
-  # UNVERIFIED: check path on a map before collection starts
+    points: [[12.84938, 77.66951], [12.87976, 77.64559], [12.91105, 77.62637]]
+  # Path checked on OpenStreetMap routing, not yet against TomTom
   - id: marathahalli-whitefield
     name: Marathahalli to Whitefield (ITPL)
     corridor: Marathahalli – Whitefield (ITPL)
     direction: eastbound
-    points: [[12.9569, 77.7011], [12.9660, 77.7180], [12.9870, 77.7380]]
-  # UNVERIFIED: check path on a map before collection starts
+    points: [[12.95665, 77.70605], [12.96606, 77.71823], [12.98766, 77.73601]]
+  # Path checked on OpenStreetMap routing, not yet against TomTom
   - id: whitefield-marathahalli
     name: Whitefield (ITPL) to Marathahalli
     corridor: Marathahalli – Whitefield (ITPL)
     direction: westbound
-    points: [[12.9870, 77.7380], [12.9656, 77.7180], [12.9569, 77.7011]]
-  # UNVERIFIED: check path on a map before collection starts
+    points: [[12.98754, 77.73605], [12.96599, 77.71835], [12.95655, 77.70604]]
+  # Path checked on OpenStreetMap routing, not yet against TomTom
   - id: bellandur-sarjapurroad
     name: Bellandur to Sarjapur Road junction
     corridor: Bellandur – Sarjapur Road junction
     direction: southbound
-    points: [[12.9352, 77.6780], [12.9270, 77.6755], [12.9175, 77.6740]]
-  # UNVERIFIED: check path on a map before collection starts
+    points: [[12.92611, 77.67705], [12.9238, 77.67209], [12.92185, 77.66792]]
+  # Path checked on OpenStreetMap routing, not yet against TomTom
   - id: sarjapurroad-bellandur
     name: Sarjapur Road junction to Bellandur
     corridor: Bellandur – Sarjapur Road junction
     direction: northbound
-    points: [[12.9175, 77.6740], [12.9270, 77.6751], [12.9352, 77.6780]]
-  # UNVERIFIED: check path on a map before collection starts
+    points: [[12.92198, 77.66787], [12.92392, 77.67204], [12.92629, 77.67695]]
+  # Path checked on OpenStreetMap routing, not yet against TomTom
   - id: hebbal-manyata
     name: Hebbal to Manyata Tech Park
     corridor: Hebbal – Manyata Tech Park
     direction: eastbound
-    points: [[13.0358, 77.5970], [13.0430, 77.6100], [13.0470, 77.6210]]
-  # UNVERIFIED: check path on a map before collection starts
+    points: [[13.04374, 77.60106], [13.04114, 77.62006]]
+  # Path checked on OpenStreetMap routing, not yet against TomTom
   - id: manyata-hebbal
     name: Manyata Tech Park to Hebbal
     corridor: Hebbal – Manyata Tech Park
     direction: westbound
-    points: [[13.0470, 77.6210], [13.0426, 77.6100], [13.0358, 77.5970]]
-  # UNVERIFIED: check path on a map before collection starts
+    points: [[13.03817, 77.62573], [13.04364, 77.60107]]
+  # Path checked on OpenStreetMap routing, not yet against TomTom
   - id: silkboard-bellandur
     name: Silk Board to Bellandur (Ecospace)
     corridor: Silk Board – Bellandur (Ecospace)
     direction: eastbound
-    points: [[12.9177, 77.6238], [12.9255, 77.6600], [12.9275, 77.6812]]
-  # UNVERIFIED: check path on a map before collection starts
+    points: [[12.91721, 77.62744], [12.92416, 77.65267], [12.92759, 77.67971]]
+  # Path checked on OpenStreetMap routing, not yet against TomTom
   - id: bellandur-silkboard
     name: Bellandur (Ecospace) to Silk Board
     corridor: Silk Board – Bellandur (Ecospace)
     direction: westbound
-    points: [[12.9275, 77.6812], [12.9251, 77.6600], [12.9177, 77.6238]]
-  # UNVERIFIED: check path on a map before collection starts
+    points: [[12.92742, 77.67978], [12.92399, 77.65263], [12.9171, 77.6274]]
+  # Path checked on OpenStreetMap routing, not yet against TomTom
   - id: krpuram-whitefield
     name: KR Puram to Whitefield
     corridor: KR Puram – Whitefield
     direction: eastbound
-    points: [[13.0008, 77.6960], [12.9915, 77.7160], [12.9698, 77.7500]]
-  # UNVERIFIED: check path on a map before collection starts
+    points: [[12.99543, 77.69592], [12.99223, 77.71594], [12.98557, 77.74742]]
+  # Path checked on OpenStreetMap routing, not yet against TomTom
   - id: whitefield-krpuram
     name: Whitefield to KR Puram
     corridor: KR Puram – Whitefield
     direction: westbound
-    points: [[12.9698, 77.7500], [12.9911, 77.7160], [13.0008, 77.6960]]
-  # UNVERIFIED: check path on a map before collection starts
+    points: [[12.98545, 77.74739], [12.99216, 77.716], [12.99532, 77.6959]]
+  # Path checked on OpenStreetMap routing, not yet against TomTom
   - id: hebbal-airport
     name: Hebbal to Kempegowda Airport trumpet
     corridor: Hebbal – Kempegowda Airport trumpet
     direction: northbound
-    points: [[13.0358, 77.5970], [13.1010, 77.5960], [13.1450, 77.6020], [13.1640, 77.6060]]
-  # UNVERIFIED: check path on a map before collection starts
+    points: [[13.05507, 77.59337], [13.12007, 77.60985], [13.17033, 77.63227], [13.19707, 77.65495]]
+  # Path checked on OpenStreetMap routing, not yet against TomTom
   - id: airport-hebbal
     name: Kempegowda Airport trumpet to Hebbal
     corridor: Hebbal – Kempegowda Airport trumpet
     direction: southbound
-    points: [[13.1640, 77.6060], [13.1450, 77.6016], [13.1010, 77.5956], [13.0358, 77.5970]]
+    points: [[13.19698, 77.65501], [13.17029, 77.63236], [13.12002, 77.60996], [13.05506, 77.59349]]
