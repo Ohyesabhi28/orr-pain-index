@@ -4,7 +4,6 @@ observed_at_utc,route_id,live_s,free_flow_s,distance_m,status
 2026-12-07T12:27:48Z,marathahalli-krpuram,919,348,4343,ok
 2026-12-07T12:27:48Z,krpuram-marathahalli,674,368,4351,ok
 2026-12-07T12:27:48Z,krpuram-hebbal,2262,1121,11464,ok
-2026-12-07T12:27:48Z,hebbal-krpuram,2187,1482,15287,ok
 2026-12-07T12:27:48Z,silkboard-electroniccity,1289,728,8292,ok
 2026-12-07T12:27:48Z,electroniccity-silkboard,1413,714,8293,ok
 2026-12-07T12:27:48Z,marathahalli-whitefield,1785,1011,8026,ok
@@ -24,7 +23,6 @@ observed_at_utc,route_id,live_s,free_flow_s,distance_m,status
 2026-12-07T12:29:52Z,marathahalli-krpuram,802,370,4363,ok
 2026-12-07T12:29:52Z,krpuram-marathahalli,660,368,4351,ok
 2026-12-07T12:29:52Z,krpuram-hebbal,2188,1121,11464,ok
-2026-12-07T12:29:52Z,hebbal-krpuram,2185,1482,15287,ok
 2026-12-07T12:29:52Z,silkboard-electroniccity,1338,728,8292,ok
 2026-12-07T12:29:52Z,electroniccity-silkboard,1525,776,8327,ok
 2026-12-07T12:29:52Z,marathahalli-whitefield,1764,1011,8026,ok
