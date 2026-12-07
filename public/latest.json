@@ -1,18 +1,30 @@
 {
-  "generated_at_utc": "2026-12-07T12:31:09Z",
-  "observed_at_utc": "2026-12-07T12:31:02Z",
+  "generated_at_utc": "2026-12-07T12:31:57Z",
+  "observed_at_utc": "2026-12-07T12:31:50Z",
   "routes": [
+    {
+      "route_id": "hebbal-manyata",
+      "name": "Hebbal to Manyata Tech Park",
+      "corridor": "Hebbal \u2013 Manyata Tech Park",
+      "direction": "eastbound",
+      "status": "ok",
+      "live_s": 766,
+      "free_flow_s": 189,
+      "distance_m": 2105,
+      "pain_index": 100,
+      "minutes_lost": 9.6
+    },
     {
       "route_id": "krpuram-whitefield",
       "name": "KR Puram to Whitefield",
       "corridor": "KR Puram \u2013 Whitefield",
       "direction": "eastbound",
       "status": "ok",
-      "live_s": 1613,
+      "live_s": 1536,
       "free_flow_s": 649,
       "distance_m": 5768,
-      "pain_index": 74,
-      "minutes_lost": 16.1
+      "pain_index": 68,
+      "minutes_lost": 14.8
     },
     {
       "route_id": "whitefield-marathahalli",
@@ -20,35 +32,11 @@
       "corridor": "Marathahalli \u2013 Whitefield (ITPL)",
       "direction": "westbound",
       "status": "ok",
-      "live_s": 2443,
+      "live_s": 2479,
       "free_flow_s": 1065,
       "distance_m": 8192,
-      "pain_index": 65,
-      "minutes_lost": 23.0
-    },
-    {
-      "route_id": "hebbal-manyata",
-      "name": "Hebbal to Manyata Tech Park",
-      "corridor": "Hebbal \u2013 Manyata Tech Park",
-      "direction": "eastbound",
-      "status": "ok",
-      "live_s": 548,
-      "free_flow_s": 243,
-      "distance_m": 2123,
-      "pain_index": 63,
-      "minutes_lost": 5.1
-    },
-    {
-      "route_id": "marathahalli-silkboard",
-      "name": "Marathahalli to Silk Board",
-      "corridor": "Silk Board \u2013 Marathahalli",
-      "direction": "westbound",
-      "status": "ok",
-      "live_s": 2092,
-      "free_flow_s": 955,
-      "distance_m": 10100,
-      "pain_index": 60,
-      "minutes_lost": 18.9
+      "pain_index": 66,
+      "minutes_lost": 23.6
     },
     {
       "route_id": "electroniccity-silkboard",
@@ -56,11 +44,11 @@
       "corridor": "Silk Board \u2013 Electronic City",
       "direction": "northbound",
       "status": "ok",
-      "live_s": 1566,
+      "live_s": 1576,
       "free_flow_s": 714,
       "distance_m": 8293,
       "pain_index": 60,
-      "minutes_lost": 14.2
+      "minutes_lost": 14.4
     },
     {
       "route_id": "marathahalli-krpuram",
@@ -68,11 +56,23 @@
       "corridor": "Marathahalli \u2013 KR Puram",
       "direction": "northbound",
       "status": "ok",
-      "live_s": 792,
+      "live_s": 758,
       "free_flow_s": 370,
       "distance_m": 4363,
-      "pain_index": 57,
-      "minutes_lost": 7.0
+      "pain_index": 52,
+      "minutes_lost": 6.5
+    },
+    {
+      "route_id": "marathahalli-silkboard",
+      "name": "Marathahalli to Silk Board",
+      "corridor": "Silk Board \u2013 Marathahalli",
+      "direction": "westbound",
+      "status": "ok",
+      "live_s": 2159,
+      "free_flow_s": 1092,
+      "distance_m": 10160,
+      "pain_index": 49,
+      "minutes_lost": 17.8
     },
     {
       "route_id": "silkboard-electroniccity",
@@ -80,23 +80,11 @@
       "corridor": "Silk Board \u2013 Electronic City",
       "direction": "southbound",
       "status": "ok",
-      "live_s": 1394,
+      "live_s": 1392,
       "free_flow_s": 728,
       "distance_m": 8292,
       "pain_index": 46,
       "minutes_lost": 11.1
-    },
-    {
-      "route_id": "krpuram-marathahalli",
-      "name": "KR Puram to Marathahalli",
-      "corridor": "Marathahalli \u2013 KR Puram",
-      "direction": "southbound",
-      "status": "ok",
-      "live_s": 690,
-      "free_flow_s": 368,
-      "distance_m": 4351,
-      "pain_index": 44,
-      "minutes_lost": 5.4
     },
     {
       "route_id": "krpuram-hebbal",
@@ -104,11 +92,23 @@
       "corridor": "KR Puram \u2013 Hebbal",
       "direction": "westbound",
       "status": "ok",
-      "live_s": 2118,
+      "live_s": 2107,
       "free_flow_s": 1121,
       "distance_m": 11464,
       "pain_index": 44,
-      "minutes_lost": 16.6
+      "minutes_lost": 16.4
+    },
+    {
+      "route_id": "krpuram-marathahalli",
+      "name": "KR Puram to Marathahalli",
+      "corridor": "Marathahalli \u2013 KR Puram",
+      "direction": "southbound",
+      "status": "ok",
+      "live_s": 649,
+      "free_flow_s": 368,
+      "distance_m": 4351,
+      "pain_index": 38,
+      "minutes_lost": 4.7
     },
     {
       "route_id": "marathahalli-whitefield",
@@ -116,11 +116,23 @@
       "corridor": "Marathahalli \u2013 Whitefield (ITPL)",
       "direction": "eastbound",
       "status": "ok",
-      "live_s": 1749,
+      "live_s": 1762,
       "free_flow_s": 1011,
       "distance_m": 8026,
-      "pain_index": 36,
-      "minutes_lost": 12.3
+      "pain_index": 37,
+      "minutes_lost": 12.5
+    },
+    {
+      "route_id": "hebbal-krpuram",
+      "name": "Hebbal to KR Puram",
+      "corridor": "KR Puram \u2013 Hebbal",
+      "direction": "eastbound",
+      "status": "ok",
+      "live_s": 1894,
+      "free_flow_s": 1130,
+      "distance_m": 11060,
+      "pain_index": 34,
+      "minutes_lost": 12.7
     },
     {
       "route_id": "whitefield-krpuram",
@@ -128,10 +140,10 @@
       "corridor": "KR Puram \u2013 Whitefield",
       "direction": "westbound",
       "status": "ok",
-      "live_s": 1649,
+      "live_s": 1646,
       "free_flow_s": 975,
       "distance_m": 7917,
-      "pain_index": 35,
+      "pain_index": 34,
       "minutes_lost": 11.2
     },
     {
@@ -140,11 +152,11 @@
       "corridor": "Bellandur \u2013 Sarjapur Road junction",
       "direction": "southbound",
       "status": "ok",
-      "live_s": 156,
+      "live_s": 151,
       "free_flow_s": 93,
       "distance_m": 1097,
-      "pain_index": 34,
-      "minutes_lost": 1.1
+      "pain_index": 31,
+      "minutes_lost": 1.0
     },
     {
       "route_id": "silkboard-marathahalli",
@@ -152,23 +164,23 @@
       "corridor": "Silk Board \u2013 Marathahalli",
       "direction": "eastbound",
       "status": "ok",
-      "live_s": 1462,
+      "live_s": 1435,
       "free_flow_s": 908,
       "distance_m": 10069,
-      "pain_index": 31,
-      "minutes_lost": 9.2
+      "pain_index": 29,
+      "minutes_lost": 8.8
     },
     {
-      "route_id": "hebbal-krpuram",
-      "name": "Hebbal to KR Puram",
-      "corridor": "KR Puram \u2013 Hebbal",
-      "direction": "eastbound",
+      "route_id": "bellandur-silkboard",
+      "name": "Bellandur (Ecospace) to Silk Board",
+      "corridor": "Silk Board \u2013 Bellandur (Ecospace)",
+      "direction": "westbound",
       "status": "ok",
-      "live_s": 1798,
-      "free_flow_s": 1130,
-      "distance_m": 11060,
-      "pain_index": 30,
-      "minutes_lost": 11.1
+      "live_s": 995,
+      "free_flow_s": 640,
+      "distance_m": 6304,
+      "pain_index": 28,
+      "minutes_lost": 5.9
     },
     {
       "route_id": "sarjapurroad-bellandur",
@@ -176,10 +188,10 @@
       "corridor": "Bellandur \u2013 Sarjapur Road junction",
       "direction": "northbound",
       "status": "ok",
-      "live_s": 138,
+      "live_s": 133,
       "free_flow_s": 88,
       "distance_m": 1095,
-      "pain_index": 28,
+      "pain_index": 26,
       "minutes_lost": 0.8
     },
     {
@@ -188,11 +200,11 @@
       "corridor": "Silk Board \u2013 Bellandur (Ecospace)",
       "direction": "eastbound",
       "status": "ok",
-      "live_s": 872,
+      "live_s": 859,
       "free_flow_s": 584,
       "distance_m": 6293,
-      "pain_index": 25,
-      "minutes_lost": 4.8
+      "pain_index": 24,
+      "minutes_lost": 4.6
     },
     {
       "route_id": "airport-hebbal",
@@ -200,23 +212,11 @@
       "corridor": "Hebbal \u2013 Kempegowda Airport trumpet",
       "direction": "southbound",
       "status": "ok",
-      "live_s": 1460,
+      "live_s": 1397,
       "free_flow_s": 1033,
       "distance_m": 17692,
-      "pain_index": 21,
-      "minutes_lost": 7.1
-    },
-    {
-      "route_id": "bellandur-silkboard",
-      "name": "Bellandur (Ecospace) to Silk Board",
-      "corridor": "Silk Board \u2013 Bellandur (Ecospace)",
-      "direction": "westbound",
-      "status": "ok",
-      "live_s": 871,
-      "free_flow_s": 640,
-      "distance_m": 6304,
       "pain_index": 18,
-      "minutes_lost": 3.9
+      "minutes_lost": 6.1
     },
     {
       "route_id": "manyata-hebbal",
@@ -224,11 +224,11 @@
       "corridor": "Hebbal \u2013 Manyata Tech Park",
       "direction": "westbound",
       "status": "ok",
-      "live_s": 316,
+      "live_s": 320,
       "free_flow_s": 242,
       "distance_m": 2868,
-      "pain_index": 15,
-      "minutes_lost": 1.2
+      "pain_index": 16,
+      "minutes_lost": 1.3
     },
     {
       "route_id": "hebbal-airport",
@@ -236,11 +236,11 @@
       "corridor": "Hebbal \u2013 Kempegowda Airport trumpet",
       "direction": "northbound",
       "status": "ok",
-      "live_s": 1202,
+      "live_s": 1067,
       "free_flow_s": 990,
       "distance_m": 17714,
-      "pain_index": 11,
-      "minutes_lost": 3.5
+      "pain_index": 4,
+      "minutes_lost": 1.3
     }
   ]
 }

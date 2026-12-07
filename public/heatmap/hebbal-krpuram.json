@@ -199,15 +199,15 @@
       "weekday": 0,
       "slot": "17:30",
       "median_index": null,
-      "n": 2,
-      "weeks": 1,
+      "n": 0,
+      "weeks": 0,
       "status": "insufficient"
     },
     {
       "weekday": 0,
       "slot": "18:00",
       "median_index": null,
-      "n": 1,
+      "n": 2,
       "weeks": 1,
       "status": "insufficient"
     },
