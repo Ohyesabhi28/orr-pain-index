@@ -1,288 +1,288 @@
 {
-  "generated_at_utc": "2026-12-09T11:01:42Z",
+  "generated_at_utc": "2026-12-10T01:25:23Z",
   "windows": {
     "7d": [
       {
         "route_id": "krpuram-whitefield",
         "name": "KR Puram to Whitefield",
-        "avg_index": 55.1,
-        "avg_minutes_lost": 11.9,
-        "n": 8
+        "avg_index": 51.2,
+        "avg_minutes_lost": 11.1,
+        "n": 9
       },
       {
         "route_id": "hebbal-manyata",
         "name": "Hebbal to Manyata Tech Park",
-        "avg_index": 54.0,
-        "avg_minutes_lost": 4.2,
-        "n": 8
+        "avg_index": 48.1,
+        "avg_minutes_lost": 3.8,
+        "n": 9
       },
       {
         "route_id": "marathahalli-krpuram",
         "name": "Marathahalli to KR Puram",
-        "avg_index": 51.5,
-        "avg_minutes_lost": 6.4,
-        "n": 8
+        "avg_index": 46.3,
+        "avg_minutes_lost": 5.7,
+        "n": 9
       },
       {
         "route_id": "marathahalli-silkboard",
         "name": "Marathahalli to Silk Board",
-        "avg_index": 50.9,
-        "avg_minutes_lost": 18.2,
-        "n": 8
+        "avg_index": 45.2,
+        "avg_minutes_lost": 16.1,
+        "n": 9
       },
       {
         "route_id": "whitefield-marathahalli",
         "name": "Whitefield (ITPL) to Marathahalli",
-        "avg_index": 49.6,
-        "avg_minutes_lost": 16.6,
-        "n": 8
+        "avg_index": 44.3,
+        "avg_minutes_lost": 14.8,
+        "n": 9
       },
       {
         "route_id": "krpuram-marathahalli",
         "name": "KR Puram to Marathahalli",
-        "avg_index": 39.9,
-        "avg_minutes_lost": 4.9,
-        "n": 8
+        "avg_index": 35.4,
+        "avg_minutes_lost": 4.3,
+        "n": 9
       },
       {
         "route_id": "electroniccity-silkboard",
         "name": "Electronic City to Silk Board",
-        "avg_index": 35.4,
-        "avg_minutes_lost": 8.6,
-        "n": 8
+        "avg_index": 31.6,
+        "avg_minutes_lost": 7.7,
+        "n": 9
       },
       {
         "route_id": "krpuram-hebbal",
         "name": "KR Puram to Hebbal",
-        "avg_index": 34.4,
-        "avg_minutes_lost": 12.9,
-        "n": 8
+        "avg_index": 30.9,
+        "avg_minutes_lost": 11.5,
+        "n": 9
       },
       {
         "route_id": "whitefield-krpuram",
         "name": "Whitefield to KR Puram",
-        "avg_index": 29.6,
-        "avg_minutes_lost": 9.7,
-        "n": 8
-      },
-      {
-        "route_id": "marathahalli-whitefield",
-        "name": "Marathahalli to Whitefield (ITPL)",
-        "avg_index": 29.1,
-        "avg_minutes_lost": 10.0,
-        "n": 8
+        "avg_index": 26.4,
+        "avg_minutes_lost": 8.6,
+        "n": 9
       },
       {
         "route_id": "silkboard-electroniccity",
         "name": "Silk Board to Electronic City",
-        "avg_index": 29.1,
-        "avg_minutes_lost": 7.0,
-        "n": 8
+        "avg_index": 26.1,
+        "avg_minutes_lost": 6.3,
+        "n": 9
+      },
+      {
+        "route_id": "marathahalli-whitefield",
+        "name": "Marathahalli to Whitefield (ITPL)",
+        "avg_index": 26.0,
+        "avg_minutes_lost": 9.0,
+        "n": 9
       },
       {
         "route_id": "bellandur-sarjapurroad",
         "name": "Bellandur to Sarjapur Road junction",
-        "avg_index": 26.1,
-        "avg_minutes_lost": 1.3,
-        "n": 8
+        "avg_index": 23.3,
+        "avg_minutes_lost": 1.1,
+        "n": 9
       },
       {
         "route_id": "bellandur-silkboard",
         "name": "Bellandur (Ecospace) to Silk Board",
-        "avg_index": 24.9,
-        "avg_minutes_lost": 5.3,
-        "n": 8
+        "avg_index": 22.1,
+        "avg_minutes_lost": 4.7,
+        "n": 9
       },
       {
         "route_id": "manyata-hebbal",
         "name": "Manyata Tech Park to Hebbal",
-        "avg_index": 23.6,
-        "avg_minutes_lost": 1.9,
-        "n": 8
+        "avg_index": 21.1,
+        "avg_minutes_lost": 1.7,
+        "n": 9
       },
       {
         "route_id": "silkboard-marathahalli",
         "name": "Silk Board to Marathahalli",
-        "avg_index": 22.5,
-        "avg_minutes_lost": 6.8,
-        "n": 8
+        "avg_index": 20.0,
+        "avg_minutes_lost": 6.0,
+        "n": 9
       },
       {
         "route_id": "hebbal-krpuram",
         "name": "Hebbal to KR Puram",
-        "avg_index": 22.2,
-        "avg_minutes_lost": 8.0,
-        "n": 6
+        "avg_index": 19.7,
+        "avg_minutes_lost": 7.1,
+        "n": 7
       },
       {
         "route_id": "sarjapurroad-bellandur",
         "name": "Sarjapur Road junction to Bellandur",
-        "avg_index": 17.9,
+        "avg_index": 16.0,
         "avg_minutes_lost": 0.5,
-        "n": 8
+        "n": 9
       },
       {
         "route_id": "silkboard-bellandur",
         "name": "Silk Board to Bellandur (Ecospace)",
-        "avg_index": 16.4,
-        "avg_minutes_lost": 3.2,
-        "n": 8
+        "avg_index": 14.6,
+        "avg_minutes_lost": 2.8,
+        "n": 9
       },
       {
         "route_id": "airport-hebbal",
         "name": "Kempegowda Airport trumpet to Hebbal",
-        "avg_index": 10.8,
-        "avg_minutes_lost": 3.7,
-        "n": 8
+        "avg_index": 9.7,
+        "avg_minutes_lost": 3.3,
+        "n": 9
       },
       {
         "route_id": "hebbal-airport",
         "name": "Hebbal to Kempegowda Airport trumpet",
-        "avg_index": 4.9,
-        "avg_minutes_lost": 1.6,
-        "n": 8
+        "avg_index": 5.9,
+        "avg_minutes_lost": 1.9,
+        "n": 9
       }
     ],
     "28d": [
       {
         "route_id": "krpuram-whitefield",
         "name": "KR Puram to Whitefield",
-        "avg_index": 55.1,
-        "avg_minutes_lost": 11.9,
-        "n": 8
+        "avg_index": 51.2,
+        "avg_minutes_lost": 11.1,
+        "n": 9
       },
       {
         "route_id": "hebbal-manyata",
         "name": "Hebbal to Manyata Tech Park",
-        "avg_index": 54.0,
-        "avg_minutes_lost": 4.2,
-        "n": 8
+        "avg_index": 48.1,
+        "avg_minutes_lost": 3.8,
+        "n": 9
       },
       {
         "route_id": "marathahalli-krpuram",
         "name": "Marathahalli to KR Puram",
-        "avg_index": 51.5,
-        "avg_minutes_lost": 6.4,
-        "n": 8
+        "avg_index": 46.3,
+        "avg_minutes_lost": 5.7,
+        "n": 9
       },
       {
         "route_id": "marathahalli-silkboard",
         "name": "Marathahalli to Silk Board",
-        "avg_index": 50.9,
-        "avg_minutes_lost": 18.2,
-        "n": 8
+        "avg_index": 45.2,
+        "avg_minutes_lost": 16.1,
+        "n": 9
       },
       {
         "route_id": "whitefield-marathahalli",
         "name": "Whitefield (ITPL) to Marathahalli",
-        "avg_index": 49.6,
-        "avg_minutes_lost": 16.6,
-        "n": 8
+        "avg_index": 44.3,
+        "avg_minutes_lost": 14.8,
+        "n": 9
       },
       {
         "route_id": "krpuram-marathahalli",
         "name": "KR Puram to Marathahalli",
-        "avg_index": 39.9,
-        "avg_minutes_lost": 4.9,
-        "n": 8
+        "avg_index": 35.4,
+        "avg_minutes_lost": 4.3,
+        "n": 9
       },
       {
         "route_id": "electroniccity-silkboard",
         "name": "Electronic City to Silk Board",
-        "avg_index": 35.4,
-        "avg_minutes_lost": 8.6,
-        "n": 8
+        "avg_index": 31.6,
+        "avg_minutes_lost": 7.7,
+        "n": 9
       },
       {
         "route_id": "krpuram-hebbal",
         "name": "KR Puram to Hebbal",
-        "avg_index": 34.4,
-        "avg_minutes_lost": 12.9,
-        "n": 8
+        "avg_index": 30.9,
+        "avg_minutes_lost": 11.5,
+        "n": 9
       },
       {
         "route_id": "whitefield-krpuram",
         "name": "Whitefield to KR Puram",
-        "avg_index": 29.6,
-        "avg_minutes_lost": 9.7,
-        "n": 8
-      },
-      {
-        "route_id": "marathahalli-whitefield",
-        "name": "Marathahalli to Whitefield (ITPL)",
-        "avg_index": 29.1,
-        "avg_minutes_lost": 10.0,
-        "n": 8
+        "avg_index": 26.4,
+        "avg_minutes_lost": 8.6,
+        "n": 9
       },
       {
         "route_id": "silkboard-electroniccity",
         "name": "Silk Board to Electronic City",
-        "avg_index": 29.1,
-        "avg_minutes_lost": 7.0,
-        "n": 8
+        "avg_index": 26.1,
+        "avg_minutes_lost": 6.3,
+        "n": 9
+      },
+      {
+        "route_id": "marathahalli-whitefield",
+        "name": "Marathahalli to Whitefield (ITPL)",
+        "avg_index": 26.0,
+        "avg_minutes_lost": 9.0,
+        "n": 9
       },
       {
         "route_id": "bellandur-sarjapurroad",
         "name": "Bellandur to Sarjapur Road junction",
-        "avg_index": 26.1,
-        "avg_minutes_lost": 1.3,
-        "n": 8
+        "avg_index": 23.3,
+        "avg_minutes_lost": 1.1,
+        "n": 9
       },
       {
         "route_id": "bellandur-silkboard",
         "name": "Bellandur (Ecospace) to Silk Board",
-        "avg_index": 24.9,
-        "avg_minutes_lost": 5.3,
-        "n": 8
+        "avg_index": 22.1,
+        "avg_minutes_lost": 4.7,
+        "n": 9
       },
       {
         "route_id": "manyata-hebbal",
         "name": "Manyata Tech Park to Hebbal",
-        "avg_index": 23.6,
-        "avg_minutes_lost": 1.9,
-        "n": 8
+        "avg_index": 21.1,
+        "avg_minutes_lost": 1.7,
+        "n": 9
       },
       {
         "route_id": "silkboard-marathahalli",
         "name": "Silk Board to Marathahalli",
-        "avg_index": 22.5,
-        "avg_minutes_lost": 6.8,
-        "n": 8
+        "avg_index": 20.0,
+        "avg_minutes_lost": 6.0,
+        "n": 9
       },
       {
         "route_id": "hebbal-krpuram",
         "name": "Hebbal to KR Puram",
-        "avg_index": 22.2,
-        "avg_minutes_lost": 8.0,
-        "n": 6
+        "avg_index": 19.7,
+        "avg_minutes_lost": 7.1,
+        "n": 7
       },
       {
         "route_id": "sarjapurroad-bellandur",
         "name": "Sarjapur Road junction to Bellandur",
-        "avg_index": 17.9,
+        "avg_index": 16.0,
         "avg_minutes_lost": 0.5,
-        "n": 8
+        "n": 9
       },
       {
         "route_id": "silkboard-bellandur",
         "name": "Silk Board to Bellandur (Ecospace)",
-        "avg_index": 16.4,
-        "avg_minutes_lost": 3.2,
-        "n": 8
+        "avg_index": 14.6,
+        "avg_minutes_lost": 2.8,
+        "n": 9
       },
       {
         "route_id": "airport-hebbal",
         "name": "Kempegowda Airport trumpet to Hebbal",
-        "avg_index": 10.8,
-        "avg_minutes_lost": 3.7,
-        "n": 8
+        "avg_index": 9.7,
+        "avg_minutes_lost": 3.3,
+        "n": 9
       },
       {
         "route_id": "hebbal-airport",
         "name": "Hebbal to Kempegowda Airport trumpet",
-        "avg_index": 4.9,
-        "avg_minutes_lost": 1.6,
-        "n": 8
+        "avg_index": 5.9,
+        "avg_minutes_lost": 1.9,
+        "n": 9
       }
     ]
   }
