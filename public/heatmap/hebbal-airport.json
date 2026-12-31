@@ -958,10 +958,10 @@
     {
       "weekday": 3,
       "slot": "11:00",
-      "median_index": null,
-      "n": 2,
-      "weeks": 2,
-      "status": "insufficient"
+      "median_index": 4,
+      "n": 3,
+      "weeks": 3,
+      "status": "ok"
     },
     {
       "weekday": 3,
